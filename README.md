@@ -1,3 +1,5 @@
+# \# Project README - Feature Branch
+
 # \## Git Branching Practical
 
 # 
@@ -16,5 +18,5 @@
 
 # \- Practiced Git commits.
 
-# \- Practiced merging branches.CSA1023-SOFTWARE-ENGINEERING
+# \- Practiced merging branches.
 
